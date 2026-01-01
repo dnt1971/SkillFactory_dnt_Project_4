@@ -61,14 +61,16 @@
 7) Выгрузка в GitHub
 8) Документирование проекта
 
-Файл программы с результами работы [можно скачать тут](https://github.com/dnt1971/PROJECT-3.-EDA-Feature-Engineering.-Kaggle/blob/master/EDA_Project_3_model.ipynb).
+Файл программы с результами работы [можно скачать тут](https://github.com/dnt1971/SkillFactory_dnt_Project_4/blob/master/PROJECT_4_ML_itog.ipynb).
+
+Файл с данными [можно скачать тут](https://github.com/dnt1971/SkillFactory_dnt_Project_4/blob/master/data/bank_fin.csv).
 
 
 :arrow_up:[к оглавлению](#оглавление)
 
 ### Результаты:  
 Построена модель, предсказывающая открытие депозита клиентом
-Файл с предсказанными рейтингами [тут](https://github.com/dnt1971/PROJECT-3.-EDA-Feature-Engineering.-Kaggle/blob/master/hotels_submit_predict.csv).
+
 
 :arrow_up:[к оглавлению](#оглавление)
 
